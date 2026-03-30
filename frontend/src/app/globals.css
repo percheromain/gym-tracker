@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #180A0A;
+  --foreground: #D6D5A8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #003049;
+    --foreground: #fdf0d5;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BodyMap muscle hover glow */
+svg polygon,
+svg path {
+  transition: fill 0.2s ease, filter 0.2s ease;
+}
+
+.body-map-container svg polygon:hover,
+.body-map-container svg path:hover {
+  fill: #F10086 !important;
+  filter: drop-shadow(0 0 8px rgba(241, 0, 134, 0.7));
+  cursor: pointer;
+}
+
+/* Coach chat custom scrollbar */
+.coach-chat-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.coach-chat-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.coach-chat-scroll::-webkit-scrollbar-thumb {
+  background: rgba(241, 0, 134, 0.3);
+  border-radius: 4px;
+}
+.coach-chat-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(241, 0, 134, 0.5);
+}
+
+/* Pulse animation for mic recording */
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(241, 0, 134, 0.6); }
+  70% { box-shadow: 0 0 0 10px rgba(241, 0, 134, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(241, 0, 134, 0); }
+}

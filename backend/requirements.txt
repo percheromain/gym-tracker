@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+asyncpg
+alembic
+mistralai>=2.0.0
+pyjwt
+bcrypt
+python-multipart
+pgvector
+PyPDF2
+langchain-text-splitters
